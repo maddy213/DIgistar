@@ -906,6 +906,11 @@ footer {
 
 @media (max-width: 560px) {
 
+  nav .logo-image, nav .logo-fallback {
+    width: 42px;
+    height: 42px;
+  }
+
   html {
     scroll-padding-top: 70px;
   }
@@ -1158,6 +1163,28 @@ footer {
   outline-offset: 2px;
 }
 
+
+/* DigiStar logo image + editable placeholder */
+.logo-image {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  display: block;
+  flex: none;
+}
+.logo-fallback {
+  display: none;
+  width: 52px;
+  height: 52px;
+  border-radius: 9px;
+  place-items: center;
+  color: #fff;
+  font: 800 11px 'Sora', sans-serif;
+  letter-spacing: -.04em;
+  background: linear-gradient(135deg, var(--coral), var(--violet));
+  flex: none;
+}
+
 </style>
 </head>
 
@@ -1174,7 +1201,9 @@ footer {
   <nav>
 
     <div class="logo">
-      <span class="logo-mark"></span>
+      <img src="Digistarlogo.jpeg" alt="DigiStar logo" class="logo-image"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+      <span class="logo-fallback" aria-hidden="true">DS</span>
       DigiStar
     </div>
 
@@ -1182,6 +1211,7 @@ footer {
       <a href="#approach">Our approach</a>
       <a href="#services">What we do</a>
       <a href="#clients">Clients</a>
+      <a href="finstar.html">Finstar</a>
       <a href="#contact">Contact</a>
     </div>
 
@@ -1707,7 +1737,9 @@ footer {
       <div class="foot-col">
 
         <div class="logo" style="margin-bottom:14px;">
-          <span class="logo-mark"></span>
+          <img src="Digistarlogo.jpeg" alt="DigiStar logo" class="logo-image"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+      <span class="logo-fallback" aria-hidden="true">DS</span>
           DigiStar
         </div>
 
@@ -1733,8 +1765,10 @@ footer {
 
       <div class="foot-col">
 
-        <h5>Contact</h5>
+        <h5>Explore</h5>
+        <a href="finstar.html">Finstar</a>
 
+        <h5>Contact</h5>
         <a href="mailto:contact@digistar.in">
           contact@digistar.in
         </a>
