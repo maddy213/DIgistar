@@ -875,8 +875,28 @@ footer {
     padding-right: 20px;
   }
 
+  /* Keep Finstar visible in the mobile header; hide the other nav links. */
   .navlinks {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    margin-left: auto;
+  }
+
+  .navlinks a {
     display: none;
+  }
+
+  .navlinks a[href="finstar.html"] {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    padding: 8px 12px;
+    border: 1px solid rgba(124,58,237,0.25);
+    border-radius: 100px;
+    color: var(--violet);
+    font-size: 13px;
+    font-weight: 700;
   }
 
   .hero {
@@ -906,9 +926,24 @@ footer {
 
 @media (max-width: 560px) {
 
+  nav {
+    gap: 8px;
+  }
+
   nav .logo-image, nav .logo-fallback {
-    width: 42px;
-    height: 42px;
+    width: 38px;
+    height: 38px;
+  }
+
+  nav .logo {
+    gap: 6px;
+    font-size: 15px;
+    white-space: nowrap;
+  }
+
+  .navlinks a[href="finstar.html"] {
+    padding: 7px 9px;
+    font-size: 12px;
   }
 
   html {
@@ -935,8 +970,8 @@ footer {
   }
 
   .nav-cta {
-    padding: 10px 16px;
-    font-size: 13px;
+    padding: 9px 11px;
+    font-size: 12px;
   }
 
   .hero {

@@ -125,7 +125,18 @@
       .container { width: min(100% - 36px, 1120px); }
       .nav { min-height: 96px; }
       .nav-links { gap: 15px; font-size: .8rem; }
-      .nav-links a:not(.nav-cta) { display: none; }
+      .nav-links a:not(.nav-cta):not(.parent-link) { display: none;}
+
+.nav-links .parent-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  border: 1px solid rgba(114, 83, 199, .4);
+  border-radius: 999px;
+  color: #55496f;
+  font-size: .8rem;
+  white-space: nowrap;
+}
       .nav-cta { padding: 9px 14px; }
       h1 { font-size: clamp(2.7rem, 13vw, 4rem); }
       section { padding: 72px 0; }
